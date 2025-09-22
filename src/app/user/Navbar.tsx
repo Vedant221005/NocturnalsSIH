@@ -9,6 +9,7 @@ const navLinks = [
   { href: "/user/upload", label: "Upload" },
   { href: "/user/waiting-list", label: "Waitlist" },
   { href: "/user/submission", label: "Submissions" },
+  { href: "/user/report", label: "Reports" },
   { href: "/user/NFTs", label: "NFTs" },
 ]
 const Navbar = () => {
